@@ -12,7 +12,8 @@ I design software systems, lead the team that builds them, and stay close to the
 
 ### Skills
 
-- **Architecture:** Domain-Driven Design, Clean Architecture, microservices, event-driven and distributed systems, SOLID, ADRs, RFCs, C4
+- **Architecture:** Domain-Driven Design, Clean Architecture, microservices, modular monolith (modulith), SOA, event-driven and distributed systems, SOLID, ADRs, RFCs, C4
+- **Quality and operations:** observability, SLIs, SLOs, managing technical debt
 - **AI in the development lifecycle:** Claude, Codex, AI agents
 - **Backend:** C#, .NET, ASP.NET Core, REST APIs, Akka.NET, RabbitMQ
 - **Databases:** PostgreSQL, SQL Server, database design
