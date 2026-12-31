@@ -2,7 +2,7 @@
 
 **Software Architect, Principal Engineer, Tech Lead** in Athens, Greece
 
-I design software systems, set the technical direction, stay close to the code, and develop engineers through mentoring and technical training. I have more than 10 years in software: as an engineer since 2017, in SaaS, banking and iGaming, and before that as a teacher of programming. I also lead people and can support that role, while my career focus stays technical.
+I design software systems, set the technical direction and stay close to the code. Teaching is part of who I am: I develop engineers through mentoring and technical training. I have more than 10 years in software: as an engineer since 2017, in SaaS, banking and iGaming, and before that as a teacher of programming. I also lead people and can support that role, while my career focus stays technical.
 
 ### Now
 
@@ -11,6 +11,7 @@ I design software systems, set the technical direction, stay close to the code, 
 - Bringing AI into the software development lifecycle: architecture documents and automated tests
 - Mentoring and technical training of engineers
 - My own projects since 2017, now built with AI agents
+- Teaching computer science, mathematics and physics since 2004
 
 ### Skills
 
