@@ -1,6 +1,6 @@
 # Alexandros Sideris
 
-**Software Architect, Team Lead and Tech Lead** in Athens, Greece
+**Software Architect, Principal Engineer, Team and Tech Lead** in Athens, Greece
 
 I design software systems, lead the team that builds them, and stay close to the code. I have more than 10 years in software: as an engineer in SaaS, banking and iGaming, and as a teacher of programming.
 
@@ -12,14 +12,14 @@ I design software systems, lead the team that builds them, and stay close to the
 
 ### Skills
 
-- **Architecture:** Domain-Driven Design, Clean Architecture, microservices, modular monolith (modulith), SOA, event-driven and distributed systems, SOLID, ADRs, RFCs, C4
+- **Architecture:** Domain-Driven Design, Clean Architecture, microservices, modular monolith (modulith), vertical slices, ports and adapters, multi-tenancy, SOA, event-driven and distributed systems, SOLID, ADRs, RFCs, C4
 - **Modernisation and operations:** reverse engineering and redesign of legacy systems, technical debt, observability, SLIs, SLOs
 - **AI in the development lifecycle:** Claude, Codex, AI agents
-- **Backend:** C#, .NET, ASP.NET Core, REST APIs, Akka.NET, RabbitMQ
-- **Databases:** PostgreSQL, SQL Server, database design
-- **Cloud and delivery:** Azure, Docker, Kubernetes, OpenShift, Git
-- **Frontend:** TypeScript, JavaScript, Angular, Vue.js, Blazor, .NET MAUI
-- **Testing:** Playwright, automated tests
+- **Backend:** C#, .NET, ASP.NET Core, Aspire, EF Core, REST APIs, SignalR, Akka.NET, RabbitMQ, durable messaging
+- **Databases:** PostgreSQL, SQL Server, Redis, database design
+- **Cloud and delivery:** Azure, Bicep, Docker, Kubernetes, OpenShift, OpenTelemetry, GitHub Actions, Git
+- **Frontend:** TypeScript, JavaScript, Angular, Vue.js, React Native (Expo), Astro, Blazor, .NET MAUI
+- **Testing:** xUnit, Testcontainers, Playwright, Reqnroll
 - **Leadership:** technical leadership, team leadership, mentoring
 
 ### Contact
