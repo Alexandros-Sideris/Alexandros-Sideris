@@ -11,7 +11,7 @@ I design software systems, set the technical direction and stay close to the cod
 - Bringing AI into the software development lifecycle: architecture documents and automated tests
 - Mentoring and technical training of engineers
 - My own projects since 2017, now built with AI agents
-- Teaching computer science, mathematics and physics since 2004
+- Teaching computer science, mathematics, physics and electrical engineering since 2004
 
 ### Skills
 
