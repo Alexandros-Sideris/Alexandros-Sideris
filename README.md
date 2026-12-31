@@ -1,17 +1,20 @@
 # Alexandros Sideris
 
-**Software Architect, Principal Engineer, Team and Tech Lead** in Athens, Greece
+**Software Architect, Principal Engineer, Tech Lead** in Athens, Greece
 
-I design software systems, lead the team that builds them, and stay close to the code. I have more than 10 years in software: as an engineer since 2017, in SaaS, banking and iGaming, and before that as a teacher of programming.
+I design software systems, set the technical direction, mentor engineers, and stay close to the code. I have more than 10 years in software: as an engineer since 2017, in SaaS, banking and iGaming, and before that as a teacher of programming.
 
 ### Now
 
-- Architect of a next-generation billing platform, and lead of the team that builds it
+- Architect and tech lead of a next-generation billing platform
 - Moving a legacy system to microservices with Domain-Driven Design
 - Bringing AI into the software development lifecycle: architecture documents and automated tests
+- Mentoring engineers
+- Personal projects since 2017, now built with AI agents
 
 ### Skills
 
+- **Technical leadership:** technical direction, engineering standards, mentoring
 - **Architecture:** Domain-Driven Design, Clean Architecture, microservices, modular monolith (modulith), vertical slices, ports and adapters, multi-tenancy, SOA, event-driven and distributed systems, SOLID, ADRs, RFCs, C4
 - **Modernisation and operations:** reverse engineering and redesign of legacy systems, technical debt, observability, SLIs, SLOs
 - **AI in the development lifecycle:** Claude, Codex, AI agents
@@ -20,7 +23,6 @@ I design software systems, lead the team that builds them, and stay close to the
 - **Cloud and delivery:** Azure, Bicep, Docker, Kubernetes, OpenShift, OpenTelemetry, GitHub Actions, Git
 - **Frontend:** TypeScript, JavaScript, Angular, Vue.js, React Native (Expo), Astro, Blazor, .NET MAUI
 - **Testing:** xUnit, Testcontainers, Playwright, Reqnroll
-- **Leadership:** technical leadership, team leadership, mentoring
 
 ### Contact
 
