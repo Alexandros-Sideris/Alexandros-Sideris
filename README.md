@@ -2,7 +2,7 @@
 
 **Software Architect, Principal Engineer, Team and Tech Lead** in Athens, Greece
 
-I design software systems, lead the team that builds them, and stay close to the code. I have more than 10 years in software: as an engineer in SaaS, banking and iGaming, and as a teacher of programming.
+I design software systems, lead the team that builds them, and stay close to the code. I have more than 10 years in software: as an engineer since 2017, in SaaS, banking and iGaming, and before that as a teacher of programming.
 
 ### Now
 
