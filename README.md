@@ -2,19 +2,19 @@
 
 **Software Architect, Principal Engineer, Tech Lead** in Athens, Greece
 
-I design software systems, set the technical direction, mentor engineers, and stay close to the code. I have more than 10 years in software: as an engineer since 2017, in SaaS, banking and iGaming, and before that as a teacher of programming.
+I design software systems, set the technical direction, and stay close to the code. With teaching experience since 2004, I develop engineers through mentoring and technical training. I have more than 10 years in software: as an engineer since 2017, in SaaS, banking and iGaming, and before that as a teacher of programming.
 
 ### Now
 
 - Architect and tech lead of a next-generation billing platform
 - Moving a legacy system to microservices with Domain-Driven Design
 - Bringing AI into the software development lifecycle: architecture documents and automated tests
-- Mentoring engineers
+- Mentoring and technical training of engineers
 - Personal projects since 2017, now built with AI agents
 
 ### Skills
 
-- **Technical leadership:** technical direction, engineering standards, mentoring
+- **Technical leadership:** technical direction, engineering standards, mentoring, technical training
 - **Architecture:** Domain-Driven Design, Clean Architecture, microservices, modular monolith (modulith), vertical slices, ports and adapters, multi-tenancy, SOA, event-driven and distributed systems, SOLID, ADRs, RFCs, C4
 - **Modernisation and operations:** reverse engineering and redesign of legacy systems, technical debt, observability, SLIs, SLOs
 - **AI in the development lifecycle:** Claude, Codex, AI agents
