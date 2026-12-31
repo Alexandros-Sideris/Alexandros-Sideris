@@ -10,7 +10,7 @@ I design software systems, set the technical direction, stay close to the code, 
 - Moving a legacy system to microservices with Domain-Driven Design
 - Bringing AI into the software development lifecycle: architecture documents and automated tests
 - Mentoring and technical training of engineers
-- Personal projects since 2017, now built with AI agents
+- My own projects since 2017, now built with AI agents
 
 ### Skills
 
