@@ -7,7 +7,7 @@ I design software systems, set the technical direction and stay close to the cod
 ### Now
 
 - Architect, tech lead and team lead of a next-generation billing platform
-- Moving a legacy system to microservices with Domain-Driven Design
+- Redesigning a legacy system with Domain-Driven Design, choosing microservices or a modular monolith according to the needs
 - Bringing AI into the software development lifecycle: architecture documents and automated tests
 - Mentoring and technical training of engineers
 - My own projects since 2017, now built with AI agents
