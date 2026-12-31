@@ -1,4 +1,4 @@
-# Alexandros Sideris
+# Alexandros I. Sideris
 
 **Software Architect, Principal Engineer, Tech Lead** in Athens, Greece
 
